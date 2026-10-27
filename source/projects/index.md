@@ -3,6 +3,18 @@ title: 项目
 date: 2026-07-24 00:00:00
 ---
 
+## [Molr · molr.ai](https://molr.ai)
+
+可自托管的个人 AI 助理。连接自选的本地或云端模型，通过持续对话交代任务，在后台按计划推进工作。
+
+- 通过桌面客户端或浏览器跨设备接续对话，使用独立沙盒访问其他设备的资源
+- 按角色积累上下文与记忆，每位助理拥有独立的工作区、权限和预算
+- 按需申请权限，限定授权范围与有效期，由用户逐步扩大授权
+
+项目持续开发中。
+
+→ [访问站点](https://molr.ai) · [GitHub](https://github.com/molr-ai/molr) · [项目介绍](/2026/10/27/introducing-molr/)
+
 ## [知行录 · leaderboard.cn](https://leaderboard.cn)
 
 AI 大模型评测排行榜。聚合主流基准评测数据与最新报告，基于 Bradley-Terry / Elo 配对评分算法计算综合排名。
